@@ -18,7 +18,7 @@ requires-python = ">=3.10, <4"
 dependencies = ['structlog==26.1.0', 'typing-extensions']
 
 [dependency-groups]
-dev = ["rich", "colorama", "ty==0.0.100", "loguru"]
+dev = ["rich", "colorama", "ty==0.0.115", "loguru"]
 
 [project.urls]
 Homepage = "https://github.com/trim21/sslog"
